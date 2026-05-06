@@ -1,12 +1,12 @@
-アーキテクチャ構成まとめ \\
-採用構成
-社内ユーザー
-    ↓
-AWS S3 + CloudFront（React + nginx）
-    ↓ APIリクエスト（社内IPのみ許可）
-社内PC
-├── Rails API
-└── PostgreSQL
+アーキテクチャ構成まとめ  
+採用構成  
+社内ユーザー  
+    ↓  
+AWS S3 + CloudFront（React + nginx）  
+    ↓ APIリクエスト（社内IPのみ許可）  
+社内PC  
+├── Rails API  
+└── PostgreSQL  
 
 
 ---
