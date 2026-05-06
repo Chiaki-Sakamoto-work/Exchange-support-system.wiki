@@ -1,1 +1,1 @@
-[README](../README) | [リポジトリ](https://github.com/...) | [Issues](https://github.com/.../issues)
+[README](../README.md) | [リポジトリ](https://github.com/...) | [Issues](https://github.com/.../issues)
