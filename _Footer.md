@@ -1,1 +1,1 @@
-[README](../README.md) | [リポジトリ](https://github.com/...) | [Issues](https://github.com/.../issues)
+[README](https://github.com/Chiaki-Sakamoto-work/Exchange-support-system/blob/main/README.md) | [リポジトリ](https://github.com/...) | [Issues](https://github.com/.../issues)
