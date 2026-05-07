@@ -27,7 +27,7 @@
 
 ---
 
-## 👤 2. $\color{seagreen}{ユーザー・プロフィール (User & Profile)}$
+## 👤 2. $\color{green}{ユーザー・プロフィール (User & Profile)}$
 ### 📄 プロフィール項目
 * **属性区分**: 
   * $\color{lightseagreen}{[新卒]}$ / $\color{dodgerblue}{[中途]}$ (入社1年未満)
