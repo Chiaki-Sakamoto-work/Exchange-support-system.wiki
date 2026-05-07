@@ -9,5 +9,5 @@
 - [開発環境](開発環境)
 - [ブランチ運用](ブランチ運用)
 - [issues](issues)
-- [pull requests](pull requests)
+- [pull requests](pull_requests)
 - [命名規則・Lint・コードスタイル](命名規則・Lint・コードスタイル)
