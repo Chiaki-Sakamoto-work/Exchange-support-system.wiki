@@ -23,7 +23,6 @@ docker exec -it exchange_support_system_app /bin/sh
 | 1 | `npm run check:fix` | Biomeで自動修正する |
 | 2 | `npm run check` | フォーマットとLintを確認する |
 | 3 | `npm run typecheck` | TypeScriptの型を確認する |
-| 4 | `npm run build` | 本番ビルドを確認する |
 
 > Node.jsと依存関係をホスト側に入れている場合だけ、`srcs/client` で
 > `npm run check` などを直接実行しても構いません。
