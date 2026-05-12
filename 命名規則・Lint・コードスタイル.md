@@ -45,15 +45,16 @@ docker exec -it exchange_support_system_app /bin/sh
 
 | 対象 | ルール | OK | NG |
 | :-- | :-- | :-- | :-- |
-| ファイル | `kebab-case` | `user-card.tsx` | `UserCard.tsx` |
-| ディレクトリ | `kebab-case` | `app-api/` | `appApi/` |
-| Reactコンポーネント | `PascalCase` | `UserProfile` | `userProfile` |
+| **ルーティングディレクトリ (URL)** | `kebab-case` | `event-index/` | `EventIndex/`, `eventIndex/` |
+| **Next.js 予約ファイル** | `小文字` (lowercase) | `page.tsx`, `layout.tsx` | `Page.tsx`, `PAGE.tsx` |
+| **Reactコンポーネントファイル** | `PascalCase` | `BottomNav.tsx` | `bottom-nav.tsx` |
+| **Hooks / Utils ファイル** | `camelCase` | `useAuth.ts` | `UseAuth.ts`, `use-auth.ts` |
+| Reactコンポーネント (関数名) | `PascalCase` | `UserProfile` | `userProfile` |
 | 変数 | `camelCase` | `userData` | `user_data` |
 | 関数 | `camelCase` | `fetchData` | `FetchData` |
 | 定数 | `UPPER_SNAKE_CASE` | `API_URL` | `apiUrl` |
 | interface / type | `PascalCase` | `Department` | `department` |
 | DB由来プロパティ | `snake_case` 許可 | `created_at` | - |
-
 ## boolean命名
 
 この項目はBiomeでは強制していません。レビュー時に確認します。
